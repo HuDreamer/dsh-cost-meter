@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Conversation cost",
+    "description": "See each conversation's token usage and estimated cost from the Cost button in the left sidebar. Prices use the official DeepSeek API CNY list rates, including Beijing-time peak and off-peak windows. Open a conversation from the list to return to it. Only local session logs are counted; conversations created before installing the plugin show a cost after being opened once, and unpriced models are left out of the total."
+  }
+}

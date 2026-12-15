@@ -1,0 +1,10 @@
+# Inserts the Host row that registers the `dshCostMeter` session projection.
+#
+# Override this row in the profile's cordis.patch.yml to change prices,
+# additional Beijing holidays, or the fallback price. A row override replaces
+# the whole `config` object, so write every field you want to keep.
+- insert:
+    - id: dsh-cost-meter
+      name: dsh-cost-meter
+      config:
+        timeOfDayPricing: true
